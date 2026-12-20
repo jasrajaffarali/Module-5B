@@ -38,7 +38,7 @@ print(result_arr)
 ```
 
 ## Output
-````<img width="1918" height="1027" alt="{15713CF4-B631-4DC9-A7C0-398F676FA580}" src="https://github.com/user-attachments/assets/e4e114aa-75bd-44ce-9e65-2bb11c3a89d4" />
+<img width="1918" height="1027" alt="{15713CF4-B631-4DC9-A7C0-398F676FA580}" src="https://github.com/user-attachments/assets/e4e114aa-75bd-44ce-9e65-2bb11c3a89d4" />
 
 ## Result
 The NumPy program to replace the second column in a 2D array using np.delete() and np.insert() was executed successfully and the output was verified.
